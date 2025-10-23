@@ -1,0 +1,1 @@
+# Mini Curso de Git - Secomp 2025
